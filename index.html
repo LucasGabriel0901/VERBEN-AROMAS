@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Aromas | Velas Artesanais e Fragrâncias</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome para Ícones -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body id="inicio">
+
+    <!-- Cabeçalho -->
+    <header class="header">
+        <div class="header-container">
+            <button class="mobile-menu-btn" id="mobile-menu-btn">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+
+            <div class="logo">
+                <div class="logo-circle">VB</div>
+                <div class="logo-text">
+                    <h1>VERBEN AROMAS</h1>
+                    <span>VERBEN</span>
+                </div>
+            </div>
+
+            <!-- Links do Menu mapeados para as seções -->
+            <nav class="navbar" id="navbar">
+                <a href="#inicio" class="active">Início</a>
+                <a href="#categorias">Velas</a>
+                <a href="#categorias">Difusores</a>
+                <a href="#categorias">Home Sprays</a>
+                <a href="#produtos">Kits</a>
+                <a href="#sobre">Sobre</a>
+                <a href="#rodape">Contato</a>
+            </nav>
+
+            <div class="header-icons">
+                <a href="#produtos"><i class="fa-solid fa-magnifying-glass"></i></a>
+                <a href="#rodape"><i class="fa-regular fa-user"></i></a>
+                <a href="#produtos" class="cart-icon">
+                    <i class="fa-solid fa-cart-shopping"></i>
+                    <span class="cart-count">2</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Banner Principal (Hero) -->
+    <section class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <span class="hero-tag">VELAS PREMIUM FEITAS À MÃO</span>
+            <h2>Aromas que transformam seu lar</h2>
+            <p>Velas artesanais de cera de coco e fragrâncias exclusivas para momentos que acolhem, inspiram e conectam.</p>
+            <div class="hero-buttons">
+                <!-- Botões do Banner funcionando -->
+                <a href="#produtos" class="btn btn-primary">Comprar agora</a>
+                <a href="#categorias" class="btn btn-secondary-outline">Conhecer coleção</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Benefícios -->
+    <section class="benefits">
+        <div class="benefit-item">
+            <i class="fa-solid fa-truck-fast"></i>
+            <span>Entrega para<br>todo o Brasil</span>
+        </div>
+        <div class="benefit-item">
+            <i class="fa-solid fa-hand-sparkles"></i>
+            <span>Feito<br>à mão</span>
+        </div>
+        <div class="benefit-item">
+            <i class="fa-solid fa-leaf"></i>
+            <span>Cera de<br>coco</span>
+        </div>
+        <div class="benefit-item">
+            <i class="fa-solid fa-flask"></i>
+            <span>Aromas<br>exclusivos</span>
+        </div>
+    </section>
+
+    <!-- Categorias -->
+    <section id="categorias" class="categories">
+        <div class="category-card">
+            <img src="https://i.pinimg.com/1200x/a7/9d/bb/a79dbb7f12740848b518eb933d1932b6.jpg" alt="Velas">
+            <div class="category-info">
+                <h3><i class="fa-solid fa-fire-flame-curved"></i> Velas</h3>
+                <a href="#produtos">Ver coleção &rarr;</a>
+            </div>
+        </div>
+        <div class="category-card">
+            <img src="https://i.pinimg.com/736x/ec/1b/cb/ec1bcbfa5574a217c2b54839ddacb67b.jpg" alt="Difusores">
+            <div class="category-info">
+                <h3><i class="fa-solid fa-wind"></i> Difusores</h3>
+                <a href="#produtos">Ver coleção &rarr;</a>
+            </div>
+        </div>
+        <div class="category-card">
+            <img src="https://http2.mlstatic.com/D_NQ_NP_2X_728106-MLA104003498653_012026-F.webp" alt="Home Sprays">
+            <div class="category-info">
+                <h3><i class="fa-solid fa-spray-can"></i> Home Sprays</h3>
+                <a href="#produtos">Ver coleção &rarr;</a>
+            </div>
+        </div>
+        <div class="category-card">
+            <img src="https://i.pinimg.com/736x/08/d8/03/08d80315bfe0011932e3e17398f83596.jpg" alt="Kits & Presentes">
+            <div class="category-info">
+                <h3><i class="fa-solid fa-gift"></i> Kits & Presentes</h3>
+                <a href="#produtos">Ver coleção &rarr;</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Produtos em Destaque -->
+    <section id="produtos" class="featured-products">
+        <div class="section-header">
+            <h2>Produtos em destaque</h2>
+            <a href="#categorias" class="view-all">Ver todos</a>
+        </div>
+        
+        <div class="products-grid">
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="https://i.pinimg.com/webp/1200x/2d/ae/f7/2daef758fe33805911bb5e3e6562c877.webp" alt="Iced Coffee Latte">
+                </div>
+                <div class="product-details">
+                    <h3>Iced Coffee Latte</h3>
+                    <p class="price">R$ 69,90</p>
+                    <div class="rating">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                        <span>(142)</span>
+                    </div>
+                    <button class="btn-add-cart"><i class="fa-solid fa-cart-plus"></i> Adicionar</button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="https://i.pinimg.com/1200x/70/a1/a3/70a1a3d9e890a75e3a6f04c0836bd548.jpg" alt="Bamboo">
+                </div>
+                <div class="product-details">
+                    <h3>Bamboo</h3>
+                    <p class="price">R$ 79,90</p>
+                    <div class="rating">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star-half-stroke"></i>
+                        <span>(86)</span>
+                    </div>
+                    <button class="btn-add-cart"><i class="fa-solid fa-cart-plus"></i> Adicionar</button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="https://i.pinimg.com/1200x/ef/52/3f/ef523fa820b41a130773b3f54583d308.jpg" alt="Flor de Figo">
+                </div>
+                <div class="product-details">
+                    <h3>Flor de Figo</h3>
+                    <p class="price">R$ 59,90</p>
+                    <div class="rating">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                        <span>(102)</span>
+                    </div>
+                    <button class="btn-add-cart"><i class="fa-solid fa-cart-plus"></i> Adicionar</button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="https://i.pinimg.com/736x/a0/de/c7/a0dec715e604fcc89145e60cdcc77e6d.jpg" alt="Capim Limão">
+                </div>
+                <div class="product-details">
+                    <h3>Capim Limão</h3>
+                    <p class="price">R$ 69,90</p>
+                    <div class="rating">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-regular fa-star"></i>
+                        <span>(78)</span>
+                    </div>
+                    <button class="btn-add-cart"><i class="fa-solid fa-cart-plus"></i> Adicionar</button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="https://i.pinimg.com/webp/1200x/e1/bf/a4/e1bfa4d9b99f68bfe46fa5bde1e4837c.webp" alt="Love">
+                </div>
+                <div class="product-details">
+                    <h3>Love</h3>
+                    <p class="price">R$ 89,90</p>
+                    <div class="rating">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                        <span>(121)</span>
+                    </div>
+                    <button class="btn-add-cart"><i class="fa-solid fa-cart-plus"></i> Adicionar</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sobre a Marca -->
+    <section id="sobre" class="about-brand">
+        <div class="about-image">
+            <img src="https://i.pinimg.com/webp/736x/91/53/38/915338e7b332f762928cdfc9b00b604e.webp" alt="Ambiente acolhedor com velas">
+        </div>
+        <div class="about-content">
+            <h2>Feito com propósito. Criado para transformar.</h2>
+            <p>A VB Aromas nasceu do amor por aromas e pelo cuidado com os detalhes. Usamos matérias-primas de alta qualidade, como cera de coco, fragrâncias exclusivas e ingredientes de fontes sustentáveis para levar bem-estar e aconchego para o seu dia a dia.</p>
+            
+            <div class="about-features">
+                <div class="feature"><i class="fa-solid fa-cloud"></i> Produção artesanal</div>
+                <div class="feature"><i class="fa-solid fa-box-open"></i> Matérias-primas selecionadas</div>
+                <div class="feature"><i class="fa-solid fa-recycle"></i> Embalagens sustentáveis</div>
+                <div class="feature"><i class="fa-solid fa-droplet"></i> Perfume que permanece</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Depoimentos -->
+    <section id="depoimentos" class="testimonials">
+        <h2>O que nossos clientes dizem</h2>
+        <div class="testimonials-grid">
+            <div class="testimonial-card">
+                <div class="test-header">
+                    <img src="https://images.pexels.com/photos/733872/pexels-photo-733872.jpeg?auto=compress&cs=tinysrgb&w=150" alt="Juliana M.">
+                    <div class="test-info">
+                        <h4>Juliana M.</h4>
+                        <span>São Paulo, SP</span>
+                        <div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+                    </div>
+                </div>
+                <p>"Amei cada detalhe! O aroma preenche o ambiente e a embalagem é linda."</p>
+            </div>
+            
+            <div class="testimonial-card">
+                <div class="test-header">
+                    <img src="https://images.pexels.com/photos/1239291/pexels-photo-1239291.jpeg?auto=compress&cs=tinysrgb&w=150" alt="Camila R.">
+                    <div class="test-info">
+                        <h4>Camila R.</h4>
+                        <span>Curitiba, PR</span>
+                        <div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+                    </div>
+                </div>
+                <p>"Fica sofisticado e perfuma por muito tempo. Já virou parte da nossa rotina!"</p>
+            </div>
+
+            <div class="testimonial-card">
+                <div class="test-header">
+                    <img src="https://images.pexels.com/photos/774909/pexels-photo-774909.jpeg?auto=compress&cs=tinysrgb&w=150" alt="Larissa T.">
+                    <div class="test-info">
+                        <h4>Larissa T.</h4>
+                        <span>Belo Horizonte, MG</span>
+                        <div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+                    </div>
+                </div>
+                <p>"Produtos lindos, cheirosos e sofisticados. O atendimento é impecável!"</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Rodapé -->
+    <footer id="rodape" class="footer">
+        <div class="footer-newsletter">
+            <div class="newsletter-text">
+                <h3>Receba novidades e ofertas exclusivas</h3>
+                <p>Assine nossa newsletter e ganhe 10% OFF na primeira compra.</p>
+            </div>
+            <form class="newsletter-form" onsubmit="event.preventDefault(); alert('Obrigado por assinar nossa newsletter!');">
+                <input type="email" placeholder="Seu melhor e-mail" required>
+                <button type="submit">Assinar</button>
+            </form>
+            <div class="footer-logo-circle">VB</div>
+            <div class="social-links">
+                <a href="#rodape"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#rodape"><i class="fa-brands fa-facebook-f"></i></a>
+                <a href="#rodape"><i class="fa-brands fa-pinterest-p"></i></a>
+                <a href="#rodape"><i class="fa-brands fa-tiktok"></i></a>
+            </div>
+        </div>
+
+        <div class="footer-links-grid">
+            <div class="footer-col">
+                <h4>Atendimento</h4>
+                <a href="#rodape">WhatsApp</a>
+                <a href="#rodape">Trocas e Devoluções</a>
+                <a href="#rodape">Frete e Prazos</a>
+                <a href="#rodape">Perguntas Frequentes</a>
+            </div>
+            <div class="footer-col">
+                <h4>Institucional</h4>
+                <a href="#sobre">Sobre a VB Aromas</a>
+                <a href="#produtos">Nossos Ingredientes</a>
+                <a href="#sobre">Sustentabilidade</a>
+                <a href="#rodape">Trabalhe Conosco</a>
+            </div>
+            <div class="footer-col">
+                <h4>Contato</h4>
+                <p>(47) 99163-2611</p>
+                <p>contato@vbaromas.com.br</p>
+                <p>Seg a Sex das 8h às 18h</p>
+            </div>
+            <div class="footer-col payments">
+                <h4>Formas de pagamento</h4>
+                <div class="payment-icons">
+                    <i class="fa-brands fa-cc-visa"></i>
+                    <i class="fa-brands fa-cc-mastercard"></i>
+                    <i class="fa-brands fa-pix"></i>
+                </div>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <p>&copy; 2024 VB Aromas. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <!-- Script -->
+    <script src="script.js"></script>
+</body>
+</html>
